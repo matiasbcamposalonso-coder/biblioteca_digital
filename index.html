@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca Digital INACAP</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/componentes.css">
+<link rel="stylesheet" href="css/paginas.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div id="loader">Cargando Biblioteca Digital…</div>
+<div id="app"></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="modal-root"></div>
+<button id="mail-fab" type="button" data-act="mail-open-drawer" aria-label="Abrir la bandeja de correo de demostración"></button>
+<aside id="mail-drawer" aria-label="Bandeja de correo de demostración">
+  <header>
+    <div class="row"><div><h3 id="mail-title">Bandeja de correo</h3><p class="muted small" style="margin:2px 0 0">Herramienta de demostración</p></div><span class="spacer"></span><button class="btn btn-sm btn-ghost" data-act="mail-close-drawer">Cerrar</button></div>
+    <p class="small muted" style="margin:10px 0 0">Representa al actor externo <b>Servicio de correo institucional</b> (CU12). En producción estos mensajes llegan al correo real de cada persona.</p>
+    <div class="row" style="margin-top:12px">
+      <button class="btn btn-sm" data-act="job-diario">Simular tarea diaria de avisos</button>
+      <button class="btn btn-sm btn-ghost" data-act="demo-reset">Reiniciar datos de prueba</button>
+    </div>
+  </header>
+  <div class="list" id="mail-list"></div>
+</aside>
+
+<!-- Lógica de la aplicación: el orden importa, cada archivo usa lo definido en los anteriores -->
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/almacenamiento.js"></script>
+<script src="js/iconos.js"></script>
+<script src="js/seguridad.js"></script>
+<script src="js/servicios.js"></script>
+<script src="js/interfaz.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/sesion.js"></script>
+<script src="js/router.js"></script>
+<script src="js/paginas/auth.js"></script>
+<script src="js/paginas/estudiante.js"></script>
+<script src="js/paginas/bibliotecario.js"></script>
+<script src="js/paginas/administrador.js"></script>
+<script src="js/rutas.js"></script>
+<script src="js/acciones.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

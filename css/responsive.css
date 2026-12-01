@@ -1,0 +1,11 @@
+/* responsive.css · Adaptación a pantallas pequeñas (tablet y teléfono). */
+
+@media (max-width:1180px){ .detail{grid-template-columns:180px minmax(0,1fr)} .detail .avail{grid-column:1/-1;position:static} .cover.xl{width:180px;height:258px;font-size:17px} .shelf{grid-template-columns:repeat(3,minmax(0,1fr))} .hero{grid-template-columns:1fr} .hero-art{display:none} }
+@media (max-width:980px){
+  .shell{grid-template-columns:1fr} .side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px}
+  .nav{display:flex;flex-wrap:wrap;gap:4px}.nav-label,.side-foot{display:none}.brand{padding:4px}
+  .top{padding:0 14px}.chip-secure,.timer,.user-btn .t{display:none}.top-search{display:none}
+  .g2,.g3,.g4,.g-7-5,.tiles,.sec-grid{grid-template-columns:1fr}.cat-layout{grid-template-columns:1fr}.facets{position:static}
+  .auth{grid-template-columns:1fr}.auth-visual{padding:28px}.auth-copy{margin-top:28px}.auth-art{display:none}
+  .content{padding:18px 14px 96px}.detail{grid-template-columns:1fr}.meta-grid{grid-template-columns:1fr 1fr}
+}
